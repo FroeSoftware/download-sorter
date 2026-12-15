@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <!-- Folder with a downward arrow: files dropping into sorted trays. -->
+  <path fill="#e95420" d="M8 28a8 8 0 0 1 8-8h26l12 12h58a8 8 0 0 1 8 8v8H8z"/>
+  <path fill="#f47421" d="M8 48h112v52a12 12 0 0 1-12 12H20a12 12 0 0 1-12-12z"/>
+  <path fill="#ffffff" d="M58 58h12v22h10L64 98 48 80h10z"/>
+</svg>

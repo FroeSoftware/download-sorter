@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Download Sorter
+Comment=Sort your Downloads folder into Ubuntu's own folders, with a preview and undo
+Exec=download-sorter
+Icon=download-sorter
+Terminal=false
+Categories=Utility;FileTools;
+StartupWMClass=io.github.froesoftware.DownloadSorter
+Keywords=downloads;sort;organize;files;tidy;
