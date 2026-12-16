@@ -19,6 +19,8 @@ Requires Ubuntu 24.04 or newer.
 sudo apt install ./download-sorter_1.0.0_all.deb
 ```
 
+> Seeing `Notice: Download is performed unsandboxed as root...`? That's harmless — apt normally reads packages as a restricted `_apt` user, and when the .deb sits in a folder that user can't reach (common in home folders), apt falls back to reading it as root and says so. The install still works. To avoid the notice, install from `/tmp` instead: `cp download-sorter_1.0.0_all.deb /tmp/ && sudo apt install /tmp/download-sorter_1.0.0_all.deb`
+
 3. Launch **Download Sorter** from the app grid.
 
 To uninstall: `sudo apt remove download-sorter` — your sorted files and settings are left untouched.
