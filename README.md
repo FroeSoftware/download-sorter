@@ -85,6 +85,8 @@ froe v1.0.0
 - Website: https://froesoftware.github.io/froe.github.io/
 - GitHub: https://github.com/FroeSoftware
 
+Download Sorter was built with [Muse](https://muse.ai), Meta's personal AI agent: froe specified, directed, and tested it; Muse wrote the code, tests, and release.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
